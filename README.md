@@ -18,6 +18,18 @@ O projeto foi desenvolvido de forma modular, facilitando a manutenção e a expa
 
 ---
 
+## 💰 Moedas Disponíveis
+
+Para fins de otimização, o conversor foi limitado a um conjunto de moedas populares. São elas:
+
+- **BRL** - Real Brasileiro
+- **USD** - Dólar Americano
+- **EUR** - Euro
+- **GBP** - Libra Esterlina
+- **ARS** - Peso Argentino
+- **JPY** - Iene Japonês
+
+
 ## 🌐 Link para Acessar
 
 🔗 [Clique aqui para acessar o projeto](https://devls-io.github.io/conversor-moedas/)
@@ -32,6 +44,11 @@ O projeto foi desenvolvido de forma modular, facilitando a manutenção e a expa
 - **API de Câmbio** → Integração para obter as taxas de conversão em tempo real
 
 ---
+
+## ⚠️ Aviso Legal
+
+As taxas de câmbio são fornecidas pela [ExchangeRate-API.com](https://www.exchangerate-api.com/) e são apenas para fins informativos. Considere conferir os dados para decisões financeiras.
+
 
 ## 📝 Instruções
 
